@@ -1,0 +1,20 @@
+title: Yahuan Shi
+description: Robotics and AI engineering, research, and technical notes.
+url: https://yahuanshi.github.io
+baseurl: ""
+markdown: kramdown
+collections:
+  articles:
+    output: true
+    permalink: /blog/:name.html
+defaults:
+  - scope:
+      path: ""
+      type: articles
+    values:
+      layout: article
+exclude:
+  - Gemfile
+  - Gemfile.lock
+  - README.md
+  - vendor

@@ -1,0 +1,28 @@
+---
+---
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Technical notes by Yahuan Shi on robot learning, VLA models and robotic systems.">
+  <meta name="theme-color" content="#f8f9f6">
+  <title>Blog | Yahuan Shi</title>
+  <link rel="icon" href="../img/icons/YS.png">
+  <link rel="stylesheet" href="blog.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="wrap"><nav class="nav" aria-label="Main navigation"><a class="brand" href="../index.html">Yahuan Shi</a><div class="navlinks"><a href="../index.html#projects">Projects</a><a href="../index.html#research">Research</a><a href="index.html" aria-current="page">Blog</a><a href="../index.html#about">About</a><a href="mailto:info.yahuan@gmail.com">Contact</a></div></nav></header>
+  <main id="main" class="wrap">
+    <div class="intro"><span class="eyebrow">Notes from the lab</span><h1>Robotics, in practice.</h1><p class="lead">Technical notes on robot learning, experiments and the engineering details behind intelligent manipulation.</p></div>
+    <section class="list" aria-label="Articles">
+      {% assign sorted_articles = site.articles | sort: 'order' | reverse %}
+      {% for article in sorted_articles %}
+      <article class="card"><span class="tag">{{ article.category | escape }}</span><h2><a href="{{ article.url | relative_url }}">{{ article.title | escape }}</a></h2><p>{{ article.summary | escape }}</p><a href="{{ article.url | relative_url }}">Read the article</a></article>
+      {% endfor %}
+    </section>
+  </main>
+  <footer class="footer"><div class="wrap"><span>© 2026 Yahuan Shi</span><div class="footer-links"><a href="../index.html">Home</a><a href="https://github.com/YahuanShi">GitHub</a><a href="mailto:info.yahuan@gmail.com">Email</a></div></div></footer>
+</body>
+</html>

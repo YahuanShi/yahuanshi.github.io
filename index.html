@@ -1,137 +1,73 @@
-<!DOCTYPE html>
-
+<!doctype html>
 <html lang="en">
 <head>
-  <title>Yahuan Shi</title>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet" crossorigin="anonymous">
-  <link href='https://fonts.googleapis.com/css2?family=Raleway:wght@800&family=Roboto&display=swap' rel='stylesheet' type='text/css'>
-  <link rel="stylesheet" href="styles.css">
-  <link rel="icon" type="image/x-icon" href="img/icons/YS.png">
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
-
-  <!-- Google tag (gtag.js) -->
-  <script async src="https://www.googletagmanager.com/gtag/js?id=G-T9MRZ641Z4"></script>
-  <script>
-    window.dataLayer = window.dataLayer || [];
-    function gtag(){dataLayer.push(arguments);}
-    gtag('js', new Date());
-    gtag('config', 'G-T9MRZ641Z4');
-  </script>
+  <meta name="description" content="Yahuan Shi is a robotics and AI engineer working on robot learning, visual perception and real-world manipulation.">
+  <meta name="theme-color" content="#f7f7f5">
+  <title>Yahuan Shi | Robotics &amp; AI</title>
+  <link rel="icon" href="img/icons/YS.png">
+  <style>
+    :root{color-scheme:light;--ink:#172724;--muted:#52645e;--paper:#f8f9f6;--line:#d9e2dc;--accent:#14675b;--accent-dark:#0d5148;--card:#fff;--soft:#eaf2ec}*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.65 system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}a{color:var(--accent);text-decoration-thickness:1px;text-underline-offset:4px}a:hover{color:var(--accent-dark)}a:focus-visible{outline:3px solid #dd9e44;outline-offset:4px} .wrap{width:min(1100px,calc(100% - 48px));margin:auto}.nav{display:flex;align-items:center;justify-content:space-between;gap:24px;padding:24px 0;border-bottom:1px solid var(--line)}.brand{font-weight:750;letter-spacing:-.03em;text-decoration:none;color:var(--ink)}.navlinks{display:flex;gap:26px;flex-wrap:wrap}.navlinks a{text-decoration:none;font-size:.9rem;color:var(--muted)}.hero{display:grid;grid-template-columns:minmax(0,1fr) 245px;gap:70px;align-items:center;padding:100px 0 92px}.eyebrow{font-size:.78rem;letter-spacing:.14em;text-transform:uppercase;font-weight:750;color:var(--accent)}h1,h2,h3,p{margin-top:0}h1{font-size:clamp(3rem,7vw,5.1rem);line-height:1.04;letter-spacing:-.055em;margin:16px 0 20px}h2{font-size:clamp(2rem,4vw,2.8rem);line-height:1.12;letter-spacing:-.04em;margin:0 0 22px}h3{font-size:1.2rem;line-height:1.3;letter-spacing:-.02em}.lead{font-size:clamp(1.13rem,2vw,1.35rem);color:var(--muted);max-width:720px}.actions{display:flex;gap:14px;flex-wrap:wrap;margin-top:30px}.button{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:10px 19px;border:1px solid var(--line);border-radius:8px;text-decoration:none;font-weight:650;background:white;color:var(--ink)}.button.primary{background:var(--accent);border-color:var(--accent);color:#fff}.button:hover{transform:translateY(-1px)}.monogram{width:210px;aspect-ratio:1;border-radius:50%;background:var(--soft);display:grid;place-items:center;font-size:4.4rem;letter-spacing:-.08em;color:var(--accent);font-weight:800}.section{padding:82px 0;border-top:1px solid var(--line)}.section-head{display:grid;grid-template-columns:1fr 1.25fr;gap:50px;margin-bottom:34px}.section-head p{color:var(--muted);max-width:630px}.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:26px;display:flex;flex-direction:column}.card p{color:var(--muted);font-size:.95rem}.card a{margin-top:auto;font-weight:650}.tag{color:var(--accent);font-size:.75rem;text-transform:uppercase;letter-spacing:.1em;font-weight:750;margin-bottom:18px}.two{display:grid;grid-template-columns:1fr 1fr;gap:48px}.two p,.muted{color:var(--muted)}.item{padding:21px 0;border-top:1px solid var(--line)}.item h3{margin:0 0 8px}.item p{margin:0}.research{background:var(--soft)}.pub{background:white;border:1px solid var(--line);border-radius:10px;padding:24px;margin-top:16px}.pub h3{margin-bottom:8px}.pub p{color:var(--muted);margin-bottom:12px}.footer{padding:30px 0;border-top:1px solid var(--line);color:var(--muted);font-size:.9rem}.footer .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}.links{display:flex;gap:18px}.skip{position:absolute;left:-9999px}.skip:focus{left:20px;top:10px;background:white;padding:8px;z-index:5}@media(max-width:700px){.wrap{width:min(100% - 36px,1100px)}.nav{align-items:flex-start}.navlinks{gap:12px 17px;justify-content:flex-end}.hero{display:block;padding:72px 0}.monogram{display:none}.section{padding:64px 0}.section-head,.two{grid-template-columns:1fr;gap:12px}.grid{grid-template-columns:1fr}.section-head{margin-bottom:22px}.card{min-height:190px}}@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.button:hover{transform:none}}
+    .portrait{display:block;width:210px;height:210px;object-fit:cover;object-position:center 30%;border-radius:50%;border:1px solid var(--line);background:var(--soft)}
+    @media(max-width:700px){.portrait{width:150px;height:150px;margin-top:32px}}
+    /* A restrained neutral palette and a consistent editorial rhythm. */
+    :root{--ink:#20252c;--muted:#59616b;--paper:#f7f7f5;--line:#dedfdd;--accent:#344d67;--accent-dark:#20374d;--card:#fff;--soft:#eef0f1}
+    body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;line-height:1.7}
+    .wrap{width:min(1120px,calc(100% - 64px))}
+    .nav{padding:25px 0}.brand{font-size:1rem;font-weight:700;letter-spacing:-.025em;white-space:nowrap}.navlinks{gap:30px}.navlinks a:hover{color:var(--ink)}
+    .hero{grid-template-columns:minmax(0,1fr) 240px;gap:90px;padding:112px 0 106px}
+    .eyebrow,.tag{color:#52687c;letter-spacing:.12em;font-size:.72rem;font-weight:700}
+    h1,h2,h3{color:var(--ink)}h1{font-size:clamp(3.2rem,7vw,5.35rem);font-weight:650;letter-spacing:-.055em}h2{font-size:clamp(2rem,3.5vw,2.65rem);font-weight:650;letter-spacing:-.045em}h3{font-weight:650}
+    .lead{max-width:690px;line-height:1.65}.portrait{width:220px;height:220px;border:1px solid #d6d8d9}
+    .actions{gap:10px;margin-top:34px}.button{min-height:46px;border-radius:5px;padding:10px 18px;font-size:.9rem;font-weight:600}.button.primary{background:var(--ink);border-color:var(--ink)}.button.primary:hover{background:#344d67;border-color:#344d67;color:#fff}.button:not(.primary){background:transparent;border-color:#c8cdd0}
+    .section{padding:94px 0}.section-head{grid-template-columns:1fr 1.15fr;gap:70px;margin-bottom:42px}.section-head p{margin-bottom:0}.grid{gap:0 32px}.card{background:transparent;border:0;border-top:1px solid var(--line);border-radius:0;padding:27px 0 34px}.card h3{margin-bottom:12px}.card p{line-height:1.7}.card a{font-size:.91rem;font-weight:600}
+    .card-cover{display:block;width:100%;aspect-ratio:16/9;object-fit:cover;margin-bottom:22px;background:var(--soft)}
+    .research{background:var(--paper);border-top:0;padding-top:0}.research>.wrap{border-top:1px solid var(--line);padding-top:94px}.pub{background:transparent;border:0;border-top:1px solid var(--line);border-radius:0;padding:24px 0;margin:0}.pub h3{max-width:850px}.pub p{font-size:.95rem}
+    .two{gap:70px}.item{padding:24px 0}.footer{padding:34px 0}.footer a{color:var(--muted)}
+    .side-nav{position:fixed;left:0;top:50%;z-index:10;transform:translateY(-50%);padding:14px 16px 14px 0}
+    .side-nav-panel{display:flex;flex-direction:column;gap:7px;padding:20px 18px 20px 12px;background:linear-gradient(90deg,rgba(235,237,238,.97) 0%,rgba(244,245,244,.96) 78%,rgba(247,247,245,.94) 100%);border:0;border-radius:0 10px 10px 0;box-shadow:none;opacity:0;pointer-events:none;transform:translateX(-8px);transition:opacity .18s,transform .18s}
+    .side-nav::before{content:"";position:absolute;left:0;top:50%;width:4px;height:40px;transform:translateY(-50%);border-radius:0 3px 3px 0;background:#87939f}
+    .side-nav:hover .side-nav-panel,.side-nav:focus-within .side-nav-panel{opacity:1;pointer-events:auto;transform:translateX(0)}
+    .side-nav a{padding:11px 14px;border-radius:4px;color:var(--muted);font-size:.85rem;text-decoration:none;white-space:nowrap}
+    .side-nav a:hover,.side-nav a:focus-visible{background:var(--soft);color:var(--ink)}
+    /* Typography and spacing shared across the home page. */
+    h1{font-size:clamp(3.25rem,6.3vw,5rem);line-height:1.06;letter-spacing:-.045em}
+    h2{font-size:clamp(2.1rem,3.5vw,2.625rem);line-height:1.15;letter-spacing:-.035em}
+    h3{font-size:1.22rem;line-height:1.35;letter-spacing:-.02em}
+    .eyebrow,.tag{font-size:.75rem;font-weight:650;letter-spacing:.1em}
+    .lead{max-width:43rem;font-size:clamp(1.15rem,1.6vw,1.3rem);line-height:1.58;text-wrap:pretty}
+    .section-head p{max-width:38rem;line-height:1.7;text-wrap:pretty}
+    .section-head>div>p+p{margin-top:1.15em}
+    .card h3,.pub h3{line-height:1.35;text-wrap:pretty}
+    .card p{font-size:1rem;line-height:1.65;margin:0 0 22px;text-wrap:pretty}
+    .card a{align-self:flex-start}
+    .pub{padding:28px 0}.pub p{line-height:1.65;max-width:58rem}
+    .two>div>h3{font-size:1.1rem;margin-bottom:20px}.item h3{font-size:1.05rem}.item p{line-height:1.65}
+    @media(min-width:701px) and (max-width:960px){.grid{grid-template-columns:repeat(2,minmax(0,1fr))}.hero{gap:45px}}
+    @media(max-width:700px){.wrap{width:calc(100% - 40px)}.nav{gap:14px}.navlinks{gap:10px 16px}.hero{padding:72px 0 74px}h1{font-size:clamp(2.75rem,11vw,3.25rem)}h2{font-size:clamp(2rem,8vw,2.35rem)}.lead{font-size:1.125rem}.portrait{width:150px;height:150px;margin-top:30px}.section{padding:68px 0}.research{padding-top:0}.research>.wrap{padding-top:68px}.section-head{gap:12px;margin-bottom:30px}.grid{gap:0}.card{min-height:0;padding:24px 0 30px}.two{gap:32px}}
+    @media(hover:none){.side-nav{display:none}}
+    @media(prefers-reduced-motion:reduce){.side-nav-panel{transition:none}}
+  </style>
 </head>
-
 <body>
-    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js" crossorigin="anonymous"></script>
-    <script src="script_links.js"></script>
-    <script src="resources/publications.js"></script>
-    <script src="populate_publications.js"></script>
-    <script src="populate_presentations.js"></script>
-
-    <!-- NAVBAR -->
-    <nav class="navbar navbar-expand-lg navbar-light bg-light">
-    <div class="container-fluid">
-        <!-- BRAND -->
-        <a class="navbar-brand" href="#">Yahuan Shi</a>
-        <!-- TOGGLE -->
-        <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarNavAltMarkup" aria-controls="navbarNavAltMarkup" aria-expanded="false" aria-label="Toggle navigation">
-        <span class="navbar-toggler-icon"></span>
-        </button>
-
-        <div class="collapse navbar-collapse" id="navbarNavAltMarkup">
-        <div class="navbar-nav">
-          <a class="nav-item nav-link active" href="#">Home</a>
-          <!-- <a class="nav-item nav-link" href="#panel_publications">Publications</a>
-          <a class="nav-item nav-link" href="#panel_presentations">Presentations</a>
-          <a class="nav-item nav-link" href="cv.html">CV</a> -->
-        </div>
-        </div>
-    </div>
-</nav>
-  
-  <!-- MAIN -->
-  <div class="container">
-      
-      <!-- ABOUT ME -->
-        <div class="row">
-
-            <!-- Left column -->
-            <div class="col-md-4 text-center">
-                <img class="img-responsive" src="img/face/face.png" alt="" style="height: 18vh;"><br>
-
-                <ul class="social-links">
-                  <!-- GitHub -->
-                  <li><a href="https://github.com/yahuan-shi" target="_blank"><i class="fab fa-github fa-lg"></i></a></li>
-                  <!-- LinkedIn -->
-                  <li><a href="http://linkedin.com/in/yahuan-shi-305589132" target="_blank"><i class="fab fa-linkedin fa-lg"></i></a></li>
-                  <!-- Email -->
-                  <li><a href="mailto:yahuan.shi@gmail.com"><i class="fas fa-envelope fa-lg"></i></a></li>
-                </ul>
-            </div>
-
-            <!-- Right column -->
-            <div class="col-md-8" id="about-me">
-                <h1>About me</h1>
-                
-                <div style="margin-top:3%;">
-                    <p>
-                        I am currently pursuing a Master's degree in <strong>Computational Engineering Science</strong> at <a href="https://www.tu.berlin/en/" target="_blank">Technische Universität Berlin</a>.
-                    </p>
-                    <p>
-                        I completed my Bachelor's degree in <strong>Mechanical Design, Manufacturing and Automation</strong> at <a href="https://www.bistu.edu.cn/" target="_blank">Beijing Information Science and Technology University</a>.
-                        During my studies, I also participated in the <strong>Erasmus+</strong> program as an exchange student at <a href="https://www.polimi.it/en" target="_blank">Politecnico di Milano</a>.
-                    </p>
-                    <p>
-                        My current interests include:
-                        <ul>
-                          <li>Computational Engineering and Simulation,</li>
-                          <li>AI for Engineering Applications,</li>
-                          <li>Automation and Control,</li>
-                        </ul>
-                    </p>
-                </div>
-            </div>
-        </div> 
-        <!-- <hr> HORIZONTAL RULE -->
-            
-
-        <div class="row">
-
-        <div class="accordion accordion-flush" id="accordion">
-            <div class="accordion-item" id="panel_publications">
-              <h2 class="accordion-header" id="panelsStayOpen-headingOne">
-                <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#panelsStayOpen-collapseOne" aria-expanded="true" aria-controls="panelsStayOpen-collapseOne">
-                  <h2>Publications</h2>
-                </button>
-              </h2>
-              <div id="panelsStayOpen-collapseOne" class="accordion-collapse collapse show" aria-labelledby="panelsStayOpen-headingOne">
-                <div class="accordion-body">
-                    <ul id="publications">
-                        <!-- No publications yet -->
-                    </ul>
-                </div>
-              </div>
-            </div>
-
-            <div class="accordion-item" id="panel_presentations">
-              <h2 class="accordion-header" id="panelsStayOpen-headingTwo">
-                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#panelsStayOpen-collapseTwo" aria-expanded="false" aria-controls="panelsStayOpen-collapseTwo">
-                  <h2>Presentations</h2>
-                </button>
-              </h2>
-              <div id="panelsStayOpen-collapseTwo" class="accordion-collapse collapse" aria-labelledby="panelsStayOpen-headingTwo">
-                <div class="accordion-body">
-                    <ul id="presentations">
-                        <!-- No presentations yet -->
-                    </ul>
-                </div>
-              </div>
-            </div>
-
-        </div> <!-- ACCORDION -->
-        </div> <!-- ROW -->
-
-    </div> <!-- CONTAINER -->
-
+  <a class="skip" href="#main">Skip to content</a>
+  <nav class="side-nav" aria-label="Quick navigation"><div class="side-nav-panel"><a href="#top">Home</a><a href="#projects">Projects</a><a href="#research">Research</a><a href="blog/index.html">Blog</a><a href="#about">About</a><a href="#contact">Contact</a></div></nav>
+  <header class="wrap"><nav class="nav" aria-label="Main navigation"><a class="brand" href="#top">Yahuan Shi</a><div class="navlinks"><a href="#projects">Projects</a><a href="#research">Research</a><a href="blog/index.html">Blog</a><a href="#about">About</a><a href="mailto:info.yahuan@gmail.com">Contact</a></div></nav></header>
+  <main id="main">
+    <section class="hero wrap" id="top" aria-labelledby="intro-title"><div><span class="eyebrow">Physical AI</span><h1 id="intro-title">Yahuan Shi</h1><p class="lead">Robotics &amp; AI engineer working at the intersection of robot learning and real-world systems—from research and model development to evaluation and deployment.</p><div class="actions"><a class="button primary" href="#projects">Explore projects</a><a class="button" href="https://github.com/YahuanShi">GitHub</a><a class="button" href="mailto:info.yahuan@gmail.com">Get in touch</a></div></div><img class="portrait" src="img/face/yahuan-shi-profile.png" alt="Portrait of Yahuan Shi" width="210" height="210"></section>
+    <section class="section wrap" id="projects"><div class="section-head"><div><span class="eyebrow">Selected work</span><h2>From learning to action.</h2></div><p>Selected projects in robot learning, manipulation, data pipelines, and autonomous systems—from simulation and evaluation to real-world deployment.</p></div><div class="grid">
+      <article class="card"><span class="tag">VLA · Real robot</span><h3>Pi0.5 Fine-Tuning on UR3e</h3><p>A real-robot manipulation pipeline covering demonstration collection, data conversion, LoRA fine-tuning, policy serving, and deployment on a UR3e.</p><a href="https://github.com/YahuanShi/fine-tuning-openpi" aria-label="View Pi0.5 Fine-Tuning on UR3e project on GitHub">View project ↗</a></article>
+      <article class="card"><span class="tag">Robot data · ROS 2</span><h3>Robot Demonstration Data Pipeline</h3><p>A ROS 2 pipeline for teleoperation, multi-camera recording, and processing robot demonstrations into formats used by LeRobot, ACT, and Diffusion Policy.</p><a href="https://github.com/YahuanShi/data_collection" aria-label="View Robot Demonstration Data Pipeline project on GitHub">View project ↗</a></article>
+      <article class="card"><span class="tag">Evaluation · MuJoCo</span><h3>Robot Learning Benchmark</h3><p>A MuJoCo-based Franka Panda environment for reproducible, closed-loop evaluation of ACT and Diffusion Policy under fixed seeds.</p><a href="https://github.com/YahuanShi/robot-sim" aria-label="View Robot Learning Benchmark project on GitHub">View project ↗</a></article>
+      <article class="card"><span class="tag">Imitation learning · Simulation</span><h3>Action Chunking with Transformers</h3><p>A from-scratch implementation of ACT with action chunking and temporal ensembling, evaluated in closed-loop simulation.</p><a href="https://github.com/YahuanShi/act-reimplementation" aria-label="View Action Chunking with Transformers project on GitHub">View project ↗</a></article>
+      <article class="card"><span class="tag">Generative policies · Simulation</span><h3>Diffusion Policy from Scratch</h3><p>An image-conditioned visuomotor policy implemented from scratch and evaluated in simulation.</p><a href="https://github.com/YahuanShi/diffusion-policy-reimplementation" aria-label="View Diffusion Policy from Scratch project on GitHub">View project ↗</a></article>
+      <article class="card"><span class="tag">ROS 2 · Autonomous systems</span><h3>Morpheus Simulated Rover</h3><p>A simulated mobile-manipulation system integrating autonomous navigation, perception, a 7-DOF arm, and ROS 2.</p><a href="https://github.com/YahuanShi/Morpheus" aria-label="View Morpheus Simulated Rover project on GitHub">View project ↗</a></article>
+    </div></section>
+    <section class="section research" id="research"><div class="wrap"><div class="section-head"><div><span class="eyebrow">Research</span><h2>Learning to perceive, reason, and act.</h2></div><p>My research explores how robots can understand their surroundings and use structured reasoning to perform long-horizon manipulation tasks.</p></div><article class="pub"><h3>Towards Neuro-Symbolic Procedural Reasoning for Long-Horizon Vision-Language-Action Manipulation</h3><p>Vivek Chavan, Yahuan Shi, Oliver Heimann, Kevin Haninger, Jörg Krüger · X-Reason Workshop, ECCV 2026 · non-archival extended abstract</p><a href="https://openreview.net/forum?id=J12RmzTtlC">OpenReview</a> &nbsp; <a href="https://arxiv.org/abs/2609.05369">arXiv</a></article><article class="pub"><h3>What Matters, When? Diagnosing and Improving Conditional Visual Grounding in Visuomotor Imitation Policies</h3><p>Vivek Chavan, Pengtao Xie, Yahuan Shi, Oliver Heimann, Kevin Haninger, Jörg Krüger · DexHAND Workshop, ECCV 2026 · non-archival extended abstract</p><a href="https://openreview.net/forum?id=bhVKDCQrfA">OpenReview</a> &nbsp; <a href="https://arxiv.org/abs/2609.05376">arXiv</a></article></div></section>
+    <section class="section wrap" id="about"><div class="section-head"><div><span class="eyebrow">About</span><h2>Bridging research and engineering.</h2></div><div><p>I am a robotics and AI engineer with a background in mechanical engineering, machine learning, and intelligent robotic systems. I hold an M.Sc. in Computational Engineering Science from TU Berlin, and my work focuses on robot learning, vision-language-action models, and real-world manipulation.</p><p>At Fraunhofer IPK, I worked on VLA and imitation learning methods for robotic manipulation. At Fraunhofer HHI, I work on robot learning and reinforcement learning.</p></div></div><div class="two"><div><h3>Experience &amp; education</h3><div class="item"><h3>Fraunhofer HHI</h3><p>Research Assistant · Connected Intelligence and Robotics</p></div><div class="item"><h3>Fraunhofer IPK</h3><p>Master’s thesis and research internship · Robotics &amp; computer vision</p></div><div class="item"><h3>TU Berlin</h3><p>M.Sc. Computational Engineering Science</p></div></div><div><h3>Areas of interest</h3><div class="item"><h3>Robot learning</h3><p>Vision-language-action models, world models, imitation learning and reinforcement learning.</p></div><div class="item"><h3>Robotic systems</h3><p>Humanoid robotics, locomotion, manipulation, robot control, and sim-to-real transfer.</p></div><div class="item"><h3>Machine learning</h3><p>Computer vision, multimodal learning, generative models, and model evaluation.</p></div></div></div></section>
+    <section class="section wrap" id="contact"><span class="eyebrow">Contact</span><h2>Let’s connect.</h2><p class="muted">Interested in robotics, research or a collaboration? I’d be glad to hear from you.</p><a class="button primary" href="mailto:info.yahuan@gmail.com">info.yahuan@gmail.com</a></section>
+  </main>
+  <footer class="footer"><div class="wrap"><span>© 2026 Yahuan Shi</span><div class="links"><a href="https://github.com/YahuanShi">GitHub</a><a href="https://www.linkedin.com/in/yahuan-shi-305589132">LinkedIn</a><a href="mailto:info.yahuan@gmail.com">Email</a></div></div></footer>
 </body>
 </html>

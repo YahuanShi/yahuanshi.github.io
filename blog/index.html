@@ -20,6 +20,8 @@
       {% assign sorted_articles = site.articles | sort: 'order' | reverse %}
       {% for article in sorted_articles %}
       <article class="card"><span class="tag">{{ article.category | escape }}</span><h2><a href="{{ article.url | relative_url }}">{{ article.title | escape }}</a></h2><p>{{ article.summary | escape }}</p><a href="{{ article.url | relative_url }}">Read the article</a></article>
+      {% else %}
+      <p class="meta">Articles are coming soon.</p>
       {% endfor %}
     </section>
   </main>
